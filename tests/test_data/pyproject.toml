@@ -30,4 +30,4 @@ xarray = "*"
 bar = ["foo"]
 
 [tool.pixi.dependencies]
-numpy = ">=1.10.0,<2"
+numpy = ">=1.25.0"
